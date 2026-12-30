@@ -1,33 +1,24 @@
-### Weavora Apparels
+# Weavora Apparels
 
-Weavora
+## Customizations
 
-### Installation
+### 1. Garment Cost Recovery
+Added a View Cost Recovery button in Serial No to display rental income, maintenance expenses, recovery percentage and remaining cost based on the selected date range.
 
-You can install this app using the [bench](https://github.com/frappe/bench) CLI:
+- Files: rental.py, serial_rental.js
+- Screen: Serial No
 
-```bash
-cd $PATH_TO_YOUR_BENCH
-bench get-app $URL_OF_THIS_REPO --branch version-16
-bench install-app weavora_apparels
-```
+### 2. Rental Garment Expiration Monitor
+Created a Script Report to identify garments that require review based on maintenance expenses and physical condition.
 
-### Contributing
+- Files: rental_garment_expiration_monitor.py, rental_garment_expiration_monitor.js
+- Screen: Rental Garment Expiration Monitor
 
-This app uses `pre-commit` for code formatting and linting. Please [install pre-commit](https://pre-commit.com/#installation) and enable it for this repository:
+### 3. Garment Retirement
+Added role-based validations for garment retirement approval, seconds sale and disposal.
 
-```bash
-cd apps/weavora_apparels
-pre-commit install
-```
+- Files: retirement.py, hooks.py
+- Screens: Serial No, Stock Entry
 
-Pre-commit is configured to use the following tools for checking and formatting your code:
-
-- ruff
-- eslint
-- prettier
-- pyupgrade
-
-### License
-
-mit
+### 4. Rental Invoice Print Format
+Customized the rental invoice to display garment details, rental charges, taxes and refundable security deposit.

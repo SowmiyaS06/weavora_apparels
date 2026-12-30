@@ -279,3 +279,13 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+doctype_js = {"Serial No": "public/js/serial_rental.js"}
+
+doc_events = {
+    "Serial No": {
+        "validate": "weavora_apparels.retirement.check_serial"
+    },
+    "Stock Entry": {
+        "on_submit": "weavora_apparels.retirement.check_transfer"
+    }
+}
